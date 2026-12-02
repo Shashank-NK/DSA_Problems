@@ -7,10 +7,10 @@
             "command": "cmd.exe",
             "args": [
                 "/c",
-                "g++ -std=c++17 -o code code.cpp && .\\code < input.txt > output.txt"
+                "g++ -std=c++14 -o ${fileBasenameNoExtension} ${fileBasename} && .\\${fileBasenameNoExtension} < input.txt > output.txt"
             ],
             "options": {
-                "cwd": "${workspaceFolder}\\Files_for_execution"
+                "cwd": "${fileDirname}"
             },
             "group": {
                 "kind": "build",
